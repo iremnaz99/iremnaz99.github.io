@@ -4,52 +4,37 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="İremnaz Tura - Bilgisayar Mühendisliği Öğrencisi">
-    <title>İremnaz Tura | Portfolio</title>
+    <title>İremnaz Tura | Kişisel Portfolyo</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
-
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="css/style.css">
 </head>
-
 <body>
 
-    <!-- NAVIGATION -->
     <header class="navbar">
-        <a href="index.html" class="logo">
-
-        <nav>
-    <a href="index.html" >Ana Sayfa</a>
-    <a href="about.html">Hakkımda</a>
-    <a href="projects.html">Projelerim</a>
-    <a href="education.html">Eğitim Yolculuğu</a>
-    <a href="contact.html">İletişim</a>
-      </nav>
-
+        <a href="index.html" class="logo" aria-label="İremnaz Tura ana sayfa">İ<span>T.</span></a>
+        <nav aria-label="Ana menü">
+            <a href="index.html" class="active">Ana Sayfa</a>
+            <a href="about.html">Hakkımda</a>
+            <a href="projects.html">Projelerim</a>
+            <a href="education.html">Eğitim Yolculuğu</a>
+            <a href="contact.html">İletişim</a>
+        </nav>
     </header>
 
-    <!-- HERO -->
     <main>
-
         <section class="hero" id="home">
-
             <div class="hero-content">
-
                 <div class="eyebrow">
                     <span>KİŞİSEL PORTFOLYO</span>
                     <i></i>
                 </div>
 
-                <h1>
-                    İREMNAZ
-                    <span>TURA</span>
-                </h1>
+                <h1>İREMNAZ<span>TURA</span></h1>
 
-                <h2>
-                    Bilgisayar Mühendisliği Öğrencisi
-                </h2>
+                <h2>Bilgisayar Mühendisliği Öğrencisi</h2>
 
                 <p class="intro">
                     Yazılım geliştirme, yapay zekâ ve teknolojiye ilgi duyan;
@@ -58,28 +43,19 @@
                 </p>
 
                 <div class="hero-buttons">
-                    <a href="#projects.html" class="btn primary">
-                        Projelerimi Keşfet
+                    <a href="projects.html" class="btn primary">
+                        Projelerimi Keşfet <span>→</span>
                     </a>
-
-                    <a href="#about.html" class="btn outline">
-                        Hakkımda
-                    </a>ü
-                    <a href="education.html" class="btn outline">
-                     Eğitim Yolculuğum 
-                    </a>
+                    <a href="about.html" class="btn outline">Hakkımda</a>
                 </div>
-
             </div>
 
-            <!-- PROFILE IMAGE -->
             <div class="hero-visual">
-
                 <div class="orbit orbit-one"></div>
                 <div class="orbit orbit-two"></div>
 
                 <div class="portrait-frame">
-                    <img src="images/profil.jpg" alt="İremnaz Tura">
+                    <img src="images/profil.jpg" alt="İremnaz Tura'nın profil fotoğrafı">
                 </div>
 
                 <div class="sparkle">✦</div>
@@ -88,14 +64,10 @@
                     <small>01 / DEVELOPER</small>
                     <strong>Creative Mind.</strong>
                 </div>
-
             </div>
-
         </section>
 
-        <!-- INFORMATION STRIP -->
-        <section class="info-strip">
-
+        <section class="info-strip" aria-label="Kısa bilgiler">
             <div class="info-item">
                 <div class="info-icon">♧</div>
                 <div>
@@ -127,26 +99,43 @@
                     <strong>Türkiye</strong>
                 </div>
             </div>
-
-        </section
-
-        <!-- CONTACT -->
-        <section class="content-section contact-section" id="contact">
-            
-            <h2>Birlikte <span>üretelim.</span></h2>
-            <p>Projeler ve fikirler hakkında iletişime geçebilirsin.</p>
-            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=naziremt6@gmail.com"
-   target="_blank" class="btn primary">
-   E-posta Gönder →
-</a>
         </section>
 
+        <section class="content-section" id="about-preview">
+            <div class="section-number">01 — HAKKIMDA</div>
+            <h2>Merhaba, ben <span>İremnaz.</span></h2>
+            <p>
+                Bilgisayar mühendisliği alanında kendimi geliştirmeye,
+                yeni teknolojiler keşfetmeye ve öğrendiklerimi projelere
+                dönüştürmeye odaklanıyorum. Özellikle yazılım ve yapay zekâ
+                alanlarına ilgi duyuyorum.
+            </p>
+        </section>
+
+        <section class="content-section" id="work-preview">
+            <div class="section-number">02 — ÇALIŞMALARIM</div>
+            <h2>Fikirleri <span>projeye</span> dönüştürüyorum.</h2>
+            <p>
+                Yazılım, yapay zekâ ve teknoloji odaklı çalışmalarımı
+                incelemek için projelerim sayfasını ziyaret edebilirsin.
+            </p>
+            <a href="projects.html" class="btn primary" style="margin-top:30px;">
+                Projelerimi Gör <span>→</span>
+            </a>
+        </section>
+
+        <section class="content-section contact-section" id="contact-preview">
+            <h2>Birlikte <span>üretelim.</span></h2>
+            <p>Projeler ve fikirler hakkında iletişime geçebilirsin.</p>
+            <a href="contact.html" class="btn primary">İletişime Geç <span>→</span></a>
+        </section>
     </main>
 
     <footer>
-        © 2026 İremnaz Tura
+        <span>© 2026 İremnaz Tura</span>
         <span>Designed with passion.</span>
     </footer>
 
+    <script src="js/script.js"></script>
 </body>
 </html>

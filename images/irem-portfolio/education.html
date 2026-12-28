@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="İremnaz Tura'nın katıldığı eğitimler, programlar ve sertifikalar.">
+  <title>Eğitimler & Sertifikalar | İremnaz</title>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    :root{--wine:#84243d;--wine2:#b64a66;--silver:#c8c2c5;--muted:#aaa1a6;--panel:#171316;--line:rgba(205,177,187,.2)}
+    *{box-sizing:border-box}
+    body{background:#0b0a0c;color:#f4eff1}
+    .edu-page{width:min(1160px,calc(100% - 40px));margin:auto;padding:76px 0 90px}
+    .edu-hero{text-align:center;max-width:760px;margin:0 auto 62px}
+    .edu-eyebrow{display:inline-flex;align-items:center;gap:10px;color:#c58a9a;font-size:.73rem;font-weight:800;letter-spacing:.24em;text-transform:uppercase}
+    .edu-eyebrow:before,.edu-eyebrow:after{content:"";width:28px;height:1px;background:var(--wine2)}
+    .edu-title{font-size:clamp(2.4rem,6vw,4.8rem);line-height:1.02;letter-spacing:-.045em;margin:18px 0;color:#f4eff1}
+    .edu-title span{display:block;color:#9c304b;font-style:italic}
+    .edu-lead{max-width:610px;margin:20px auto 0;color:#b9b0b4;line-height:1.85;font-size:.98rem}
+    .section-head{display:flex;align-items:end;justify-content:space-between;gap:20px;margin:0 0 27px;padding-bottom:15px;border-bottom:1px solid var(--line)}
+    .section-kicker{display:block;color:#b9788a;font-size:.68rem;font-weight:800;letter-spacing:.2em;margin-bottom:8px}
+    .section-head h2{margin:0;font-size:clamp(1.65rem,3vw,2.35rem);letter-spacing:-.03em}
+    .section-index{color:#766c71;font-size:.78rem;letter-spacing:.14em}
+    .training-section{margin-bottom:86px}
+    .training-layout{display:grid;grid-template-columns:.72fr 1.28fr;gap:34px;align-items:start}
+    .training-aside{position:sticky;top:28px;padding:28px;border:1px solid rgba(160,65,88,.35);border-radius:18px;background:radial-gradient(circle at 10% 0,rgba(132,36,61,.24),transparent 48%),linear-gradient(145deg,#1b1519,#100e10)}
+    .aside-mark{font-size:2.5rem;color:#a83d59;line-height:1;margin-bottom:20px}
+    .training-aside h3{font-size:1.35rem;margin:0 0 12px}
+    .training-aside p{color:#b9afb4;line-height:1.8;font-size:.9rem;margin:0}
+    .aside-rule{height:1px;background:linear-gradient(90deg,var(--wine2),transparent);margin:24px 0}
+    .aside-note{font-size:.76rem!important;color:#8f858a!important;letter-spacing:.04em}
+    .training-list{position:relative;display:grid;gap:14px}
+    .training-list:before{content:"";position:absolute;left:24px;top:24px;bottom:24px;width:1px;background:linear-gradient(var(--wine2),rgba(184,74,102,.08))}
+    .training-card{position:relative;display:grid;grid-template-columns:50px 1fr auto;gap:17px;align-items:center;padding:21px 23px;border:1px solid var(--line);border-radius:14px;background:linear-gradient(115deg,rgba(34,27,31,.96),rgba(17,15,17,.98));transition:.25s ease}
+    .training-card:hover{transform:translateX(5px);border-color:rgba(182,74,102,.65);box-shadow:0 14px 35px rgba(85,18,39,.16)}
+    .training-no{z-index:1;width:48px;height:48px;display:grid;place-items:center;border:1px solid rgba(191,91,116,.5);border-radius:50%;background:#21151a;color:#d59aaa;font-size:.78rem;font-weight:800}
+    .training-card h3{margin:0 0 6px;font-size:1.05rem;color:#f5eff1}
+    .training-card p{margin:0;color:#a99fa4;font-size:.84rem;line-height:1.6}
+    .training-type{white-space:nowrap;color:#c18a99;border:1px solid rgba(182,74,102,.28);background:rgba(132,36,61,.12);padding:7px 10px;border-radius:999px;font-size:.67rem;letter-spacing:.07em}
+    .cert-section{margin-top:10px}
+    .cert-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+    .cert-card{overflow:hidden;border:1px solid var(--line);border-radius:16px;background:linear-gradient(145deg,#1c171a,#100e10);transition:transform .25s,border-color .25s,box-shadow .25s}
+    .cert-card:hover{transform:translateY(-6px);border-color:rgba(182,74,102,.7);box-shadow:0 18px 40px rgba(83,17,38,.2)}
+    .cert-image-wrap{position:relative;display:block;overflow:hidden;background:#151116;aspect-ratio:4/3;border-bottom:1px solid var(--line)}
+    .cert-image{width:100%;height:100%;object-fit:contain;display:block;transition:transform .35s}
+    .cert-card:hover .cert-image{transform:scale(1.035)}
+    .view-label{position:absolute;right:12px;bottom:12px;padding:7px 10px;border:1px solid rgba(255,255,255,.25);border-radius:7px;background:rgba(12,10,12,.78);color:#fff;font-size:.7rem;backdrop-filter:blur(8px)}
+    .cert-info{padding:19px 19px 21px}
+    .cert-org{color:#c17f91;font-size:.67rem;font-weight:800;letter-spacing:.15em;text-transform:uppercase}
+    .cert-info h3{margin:9px 0 8px;font-size:1.03rem;line-height:1.4}
+    .cert-info p{margin:0;color:#aaa0a5;font-size:.82rem;line-height:1.65}
+    .cert-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:17px;padding-top:13px;border-top:1px solid var(--line);color:#8f858a;font-size:.72rem}
+    .cert-foot span:last-child{color:#c18a99}
+    .edu-footer-note{margin-top:38px;padding:19px 22px;border-left:2px solid var(--wine2);background:rgba(132,36,61,.08);color:#aaa0a5;font-size:.82rem;line-height:1.7}
+    @media(max-width:850px){.training-layout{grid-template-columns:1fr}.training-aside{position:static}.cert-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media(max-width:580px){.edu-page{width:calc(100% - 28px);padding:52px 0 65px}.edu-hero{margin-bottom:45px}.training-section{margin-bottom:62px}.section-index{display:none}.training-card{grid-template-columns:42px 1fr;gap:13px;padding:16px}.training-no{width:40px;height:40px}.training-type{grid-column:2;justify-self:start}.cert-grid{grid-template-columns:1fr}.cert-image-wrap{aspect-ratio:16/10}}
+    @media(prefers-reduced-motion:reduce){.training-card,.cert-card,.cert-image{transition:none}}
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <a href="index.html" class="logo">İREMNAZ.</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Ana Sayfa</a></li>
+        <li><a href="about.html">Hakkımda</a></li>
+        <li><a href="projects.html">Projelerim</a></li>
+        <li><a href="education.html" aria-current="page">Eğitimler</a></li>
+        <li><a href="contact.html">İletişim</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="edu-page">
+    <section class="edu-hero">
+      <span class="edu-eyebrow">ÖĞRENME • GELİŞİM • ÜRETİM</span>
+      <h1 class="edu-title">Bilgiden beceriye<span>Yolculuğum.</span></h1>
+      <p class="edu-lead">Kendimi yazılım ve teknoloji alanlarında geliştirmek için katıldığım eğitimler, programlar ve tamamladığım çalışmalar.</p>
+    </section>
+
+    <section class="training-section" aria-labelledby="training-title">
+      <div class="section-head">
+        <div><span class="section-kicker">01 / GELİŞİM YOLCULUĞU</span><h2 id="training-title">Eğitimler & Programlar</h2></div>
+        <span class="section-index">TRAINING RECORDS</span>
+      </div>
+      <div class="training-layout">
+        <aside class="training-aside">
+          <div class="aside-mark">✳</div>
+          <h3>Her yeni bilgi, yeni bir başlangıç.</h3>
+          <p>Farklı alanlarda edindiğim eğitim deneyimlerini bir araya getirerek teknik yetkinliklerimi geliştirmeye ve öğrendiklerimi projelere dönüştürmeye odaklanıyorum.</p>
+          <div class="aside-rule"></div>
+          <p class="aside-note">Eğitim kayıtları ve sertifika görselleri birbirinden ayrı sunulmuştur.</p>
+        </aside>
+        <div class="training-list">
+          <article class="training-card"><span class="training-no">01</span><div><h3>Siber Koza</h3><p>Siber güvenlik alanındaki eğitim / program kaydı.</p></div><span class="training-type">SİBER GÜVENLİK</span></article>
+          <article class="training-card"><span class="training-no">02</span><div><h3>Teleferic House</h3><p>N8N ile İş Akışı Otomasyonu eğitimi.</p></div><span class="training-type">OTOMASYON</span></article>
+          <article class="training-card"><span class="training-no">03</span><div><h3>Gen Academy</h3><p>Gen Academy programı.</p></div><span class="training-type">EĞİTİM PROGRAMI</span></article>
+          <article class="training-card"><span class="training-no">04</span><div><h3>Berk Akademi</h3><p>Temel Python Eğitimi.</p></div><span class="training-type">PYTHON</span></article>
+          <article class="training-card"><span class="training-no">05</span><div><h3>TalentCoder</h3><p>Uygulamalı Yapay Zekâ Eğitim Programı.</p></div><span class="training-type">YAPAY ZEKÂ</span></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="cert-section" aria-labelledby="cert-title">
+      <div class="section-head">
+        <div><span class="section-kicker">02 / TAMAMLANAN ÇALIŞMALAR</span><h2 id="cert-title">Sertifikalarım</h2></div>
+        <span class="section-index">CERTIFICATES</span>
+      </div>
+      <div class="cert-grid">
+        <article class="cert-card">
+          <a class="cert-image-wrap" href="images/talentcoder-uygulamali-yapay-zeka.png" target="_blank" rel="noopener" aria-label="Uygulamalı Yapay Zekâ sertifikasını büyüt"><img class="cert-image" src="images/talentcoder-uygulamali-yapay-zeka.png" alt="TalentCoders Uygulamalı Yapay Zekâ Eğitimi sertifikası"><span class="view-label">Büyüt ↗</span></a>
+          <div class="cert-info"><span class="cert-org">TalentCoders</span><h3>Uygulamalı Yapay Zekâ Eğitimi</h3><p>Python programlama, makine öğrenmesi, N8N otomasyonu ve yapay zekâ uygulamaları konularını kapsayan 18 saatlik program.</p><div class="cert-foot"><span>Katılım / Eğitim</span><span>2026</span></div></div>
+        </article>
+        <article class="cert-card">
+          <a class="cert-image-wrap" href="images/ai-for-tomorrow.png" target="_blank" rel="noopener" aria-label="AI For Tomorrow sertifikasını büyüt"><img class="cert-image" src="images/ai-for-tomorrow.png" alt="AI For Tomorrow katılım sertifikası"><span class="view-label">Büyüt ↗</span></a>
+          <div class="cert-info"><span class="cert-org">TalentCoders</span><h3>AI For Tomorrow</h3><p>18 Aralık 2026 tarihinde düzenlenen yapay zekâ etkinliğine katılım sertifikası.</p><div class="cert-foot"><span>Katılım Sertifikası</span><span>18.12.2026</span></div></div>
+        </article>
+        <article class="cert-card">
+          <a class="cert-image-wrap" href="images/teleferic-house-n8n.png" target="_blank" rel="noopener" aria-label="Teleferic House N8N sertifikasını büyüt"><img class="cert-image" src="images/teleferic-house-n8n.png" alt="Teleferic House N8N ile İş Akışı Otomasyonu bitirme sertifikası"><span class="view-label">Büyüt ↗</span></a>
+          <div class="cert-info"><span class="cert-org">Teleferic House</span><h3>N8N ile İş Akışı Otomasyonu</h3><p>27 Kasım tarihinde gerçekleştirilen eğitimin başarıyla tamamlanmasına ait bitirme sertifikası.</p><div class="cert-foot"><span>Bitirme Sertifikası</span><span>27 Kasım</span></div></div>
+        </article>
+      </div>
+      <p class="edu-footer-note">Not: Bu sayfaya şu ana kadar paylaştığın üç sertifika eklendi. Yeni sertifikalar geldikçe aynı tasarım diliyle galeriye eklenebilir.</p>
+    </section>
+  </main>
+  <footer><p>© 2026 İremnaz | Tüm Hakları Saklıdır.</p></footer>
+</body>
+</html>

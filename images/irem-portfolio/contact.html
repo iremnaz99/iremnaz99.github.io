@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>İletişim | İremnaz</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header>
+    <nav class="navbar">
+        <a href="index.html" class="logo">İREMNAZ.</a>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Ana Sayfa</a></li>
+            <li><a href="about.html">Hakkımda</a></li>
+            <li><a href="projects.html">Projelerim</a></li>
+            <li><a href="contact.html">İletişim</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <section class="hero">
+        <div class="hero-content">
+
+            <p class="welcome">BENİMLE İLETİŞİME GEÇ</p>
+
+            <h1>
+                Birlikte
+                <span>İletişim Kuralım.</span>
+            </h1>
+
+            <p class="description">
+                Benimle iletişime geçmek için aşağıdaki formu doldurabilirsin.
+            </p>
+
+            <form onsubmit="mesajGonder(event)">
+
+                <input type="text" placeholder="Adınız" required>
+
+                <input type="email" placeholder="E-posta adresiniz" required>
+
+                <textarea placeholder="Mesajınız" required></textarea>
+
+                <button type="submit" class="btn">
+                    Mesaj Gönder
+                </button>
+
+            </form>
+
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 İremnaz | Tüm Hakları Saklıdır.</p>
+</footer>
+
+<script>
+function mesajGonder(event) {
+    event.preventDefault();
+    alert("Mesajınız alındı. Teşekkür ederim!");
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="İremnaz'ın yapay zekâ, IoT, siber güvenlik ve sosyal teknoloji projeleri.">
+  <title>Projelerim | İremnaz</title>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    /* Yalnızca bu sayfadaki proje alanını biçimlendirir; sitenin genel tasarımını değiştirmez. */
+    .portfolio-projects { width:min(1160px, calc(100% - 40px)); margin:0 auto; padding:76px 0 96px; }
+    .portfolio-projects .projects-intro { max-width:720px; margin:0 auto 46px; text-align:center; }
+    .portfolio-projects .eyebrow { display:inline-block; margin:0 0 14px; color:#bd8797; font-size:.76rem; font-weight:800; letter-spacing:.24em; }
+    .portfolio-projects .projects-title { margin:0; color:#f3edf0; font-size:clamp(2.2rem,5vw,4rem); line-height:1.08; }
+    .portfolio-projects .projects-title span { display:block; color:#8d263f; }
+    .portfolio-projects .projects-description { margin:18px auto 0; max-width:590px; color:#b9b1b5; line-height:1.8; }
+    .portfolio-projects .projects-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:26px; }
+    .portfolio-projects .project-item { overflow:hidden; position:relative; border:1px solid rgba(177,139,151,.25); border-radius:18px; background:linear-gradient(145deg,rgba(35,27,31,.98),rgba(13,13,16,.98)); box-shadow:0 14px 38px rgba(0,0,0,.22); transition:transform .28s ease,border-color .28s ease,box-shadow .28s ease; }
+    .portfolio-projects .project-item:hover { transform:translateY(-7px); border-color:rgba(174,54,82,.75); box-shadow:0 20px 48px rgba(95,20,43,.2); }
+    .portfolio-projects .project-cover { display:block; width:100%; aspect-ratio:16/9; object-fit:cover; background:#171317; border-bottom:1px solid rgba(177,139,151,.2); }
+    .portfolio-projects .project-content { padding:25px 27px 28px; }
+    .portfolio-projects .project-topline { display:flex; justify-content:space-between; align-items:center; gap:12px; margin-bottom:13px; }
+    .portfolio-projects .project-number { color:#bd8797; font-size:.78rem; font-weight:800; letter-spacing:.16em; }
+    .portfolio-projects .project-type { color:#c9c0c4; font-size:.68rem; letter-spacing:.12em; text-align:right; }
+    .portfolio-projects .project-name { margin:0 0 11px; color:#f4eef1; font-size:1.55rem; letter-spacing:.02em; }
+    .portfolio-projects .project-summary { min-height:58px; margin:0; color:#bcb4b8; line-height:1.7; font-size:.94rem; }
+    .portfolio-projects .project-tags { display:flex; flex-wrap:wrap; gap:8px; margin:19px 0 23px; }
+    .portfolio-projects .project-tag { padding:7px 10px; border:1px solid rgba(174,54,82,.32); border-radius:999px; color:#d8cbd0; background:rgba(119,30,54,.13); font-size:.72rem; }
+    .portfolio-projects .project-actions { display:flex; flex-wrap:wrap; gap:10px; }
+    .portfolio-projects .project-button { display:inline-flex; justify-content:center; align-items:center; min-height:42px; padding:10px 16px; border:1px solid #8d263f; border-radius:8px; color:#f8f2f4; background:#762037; text-decoration:none; font-size:.84rem; font-weight:700; transition:background .2s ease,border-color .2s ease,transform .2s ease; }
+    .portfolio-projects .project-button:hover { background:#9a2d4a; border-color:#bd6078; transform:translateY(-2px); }
+    .portfolio-projects .project-button.secondary { color:#d8cbd0; background:transparent; border-color:rgba(201,192,196,.42); }
+    .portfolio-projects .project-button.secondary:hover { color:#fff; background:rgba(255,255,255,.07); border-color:#c9c0c4; }
+    @media (max-width:760px) { .portfolio-projects { width:min(100% - 28px,560px); padding:54px 0 70px; } .portfolio-projects .projects-grid { grid-template-columns:1fr; gap:20px; } .portfolio-projects .project-content { padding:21px; } .portfolio-projects .project-summary { min-height:0; } }
+    @media (prefers-reduced-motion:reduce) { .portfolio-projects .project-item,.portfolio-projects .project-button { transition:none; } }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <a href="index.html" class="logo">İREMNAZ.</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Ana Sayfa</a></li>
+        <li><a href="about.html">Hakkımda</a></li>
+        <li><a href="projects.html">Projelerim</a></li>
+        <li><a href="contact.html">İletişim</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="portfolio-projects" aria-labelledby="projects-heading">
+      <div class="projects-intro">
+        <p class="eyebrow">PORTFOLIO / ÇALIŞMALARIM</p>
+        <h1 class="projects-title" id="projects-heading">Fikirden teknolojiye<span>Projelerim.</span></h1>
+        <p class="projects-description">Yapay zekâ, nesnelerin interneti, siber güvenlik ve sosyal fayda odağında geliştirdiğim proje fikirleri ve çalışmalarım.</p>
+      </div>
+
+      <div class="projects-grid">
+        <article class="project-item">
+          <img class="project-cover" src="images/helios-kapak.png" alt="HELIOS-AI güneş paneli izleme projesinin kapak görseli">
+          <div class="project-content">
+            <div class="project-topline"><span class="project-number">01 / ENERJİ</span><span class="project-type">AI • IoT</span></div>
+            <h2 class="project-name">HELIOS-AI</h2>
+            <p class="project-summary">Güneş panellerinde üretim kayıplarını analiz eden, olası nedenleri sınıflandıran ve ekonomik temizlik zamanı öneren akıllı izleme sistemi.</p>
+            <div class="project-tags"><span class="project-tag">Yapay Zekâ</span><span class="project-tag">ESP32</span><span class="project-tag">Sensörler</span></div>
+            <div class="project-actions"><a class="project-button" href="presentations/HELIOS-AI.pptx" download>Sunumu indir ↓</a></div>
+          </div>
+        </article>
+
+        <article class="project-item">
+          <img class="project-cover" src="images/aura-kapak.png" alt="AURA yapay zekâ destekli siber güvenlik projesinin kapak görseli">
+          <div class="project-content">
+            <div class="project-topline"><span class="project-number">02 / SİBER GÜVENLİK</span><span class="project-type">AI • SECURITY</span></div>
+            <h2 class="project-name">AURA</h2>
+            <p class="project-summary">Dolandırıcılık mesajlarını, şüpheli bağlantıları ve çalıntı hesap risklerini analiz ederek kullanıcıya açıklanabilir güvenlik uyarıları sunmayı hedefleyen sistem.</p>
+            <div class="project-tags"><span class="project-tag">NLP</span><span class="project-tag">Yapay Zekâ</span><span class="project-tag">Güvenlik</span></div>
+            <div class="project-actions"><a class="project-button" href="presentations/AURA.pptx" download>Sunumu indir ↓</a></div>
+          </div>
+        </article>
+
+        <article class="project-item">
+          <img class="project-cover" src="images/kalkan-kapak.png" alt="KALKAN-İÇ sessiz acil durum ve iç mekân konumlama projesinin kapak görseli">
+          <div class="project-content">
+            <div class="project-topline"><span class="project-number">03 / GÜVENLİK</span><span class="project-type">IoT • KONUM</span></div>
+            <h2 class="project-name">KALKAN-İÇ</h2>
+            <p class="project-summary">Okul ve kampüslerde sessiz yardım çağrısı, oda bazlı iç mekân konumlama ve güvenli tahliye yönlendirmesi sağlamayı amaçlayan sistem.</p>
+            <div class="project-tags"><span class="project-tag">ESP32</span><span class="project-tag">BLE / UWB</span><span class="project-tag">IoT</span></div>
+            <div class="project-actions"><a class="project-button" href="presentations/KALKAN-IC.pptx" download>Sunumu indir ↓</a></div>
+          </div>
+        </article>
+
+        <article class="project-item">
+          <img class="project-cover" src="images/duyupusula-kapak.png" alt="DuyuPusula duyusal çevre ve görsel rutin destek projesinin kapak görseli">
+          <div class="project-content">
+            <div class="project-topline"><span class="project-number">04 / SOSYAL TEKNOLOJİ</span><span class="project-type">IoT • ERİŞİLEBİLİRLİK</span></div>
+            <h2 class="project-name">DUYUPUSULA</h2>
+            <p class="project-summary">Otizmli çocuklar için ortamın ses, ışık ve sıcaklık koşullarını izleyen; kişiselleştirilmiş görsel rutin ve seçenek desteği sunan konsept.</p>
+            <div class="project-tags"><span class="project-tag">ESP32</span><span class="project-tag">Duyusal Destek</span><span class="project-tag">Sensörler</span></div>
+            <div class="project-actions"><a class="project-button" href="presentations/DUYUPUSULA.pptx" download>Sunumu indir ↓</a></div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 İremnaz | Tüm Hakları Saklıdır.</p>
+  </footer>
+</body>
+</html>
