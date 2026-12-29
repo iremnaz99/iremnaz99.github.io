@@ -1,22 +1,15 @@
-<<<<<<< HEAD
+
 
 :root {
     --background: #0b0709;
     --surface: #140c10;
     --burgundy: #76152e;
     --red: #a32643;
-    --light-red: #c14a62;
-=======
-:root {
-    --background: #0b0709;
-    --surface: #140c10;
-    --burgundy: #450a19;
-    --red: #521221;
-    --light-red: #4a1721;
+    --light-red: #c14a62;s
 >>>>>>> eeb7cc6 (ilk proje yüklemesi)
     --white: #f4e9e5;
     --muted: #b4a3a4;
-    --line: rgba(165, 48, 72, 0.35);
+    --line: rgba(102, 23, 47, 0.35);
 }
 
 * {
